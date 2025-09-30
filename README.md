@@ -25,10 +25,3 @@ A simple React movie app built with Vite, where users can:
 - Node.js (v14+ recommended)
 - TMDb API key (sign up for free [here](https://www.themoviedb.org/documentation/api))
 
-### Installation
-
-1. Clone this repository:
-
-```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
